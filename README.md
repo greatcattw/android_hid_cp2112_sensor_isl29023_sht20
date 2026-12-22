@@ -15,7 +15,7 @@ built it. <br>
 # cp2112 with SHT20/HTU21D 溫濕度計, by AI
 ## In progress
 ## hardware
-![pic](sht20/pic/hw.jpg)<br>
+<img src="sht20/pic/hw.jpg" alt="pic" width="50%">
 ## APK
 ### press button and read once.
 sht20a<br>
