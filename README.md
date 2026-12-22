@@ -32,17 +32,18 @@ Device 7-bit address is 0x44
 ## apk
 
 ### press button and run
-basic version
-<br>
+basic version<br>
+01_basic_ver_A<br>
 ![pic](pic/ver1.jpg)<br>
 <br>
 ### log
-show logs
-<br>
+show logs<br>
+02_ver_C<br>
 ![pic](pic/ver2.jpg)<br>
 <br>
 ### auto read
-auto read 
+auto read <br>
+03_auto_ver_D
 <br>
 ![pic](pic/ver3.jpg)<br>
 <br>
