@@ -19,12 +19,15 @@ built it. <br>
 ## APK
 ### press button and read once.
 sht20a<br>
+
 ![pic](sht20/pic/01.png)<br>
 ### press button and read once with log.
 sht20b<br>
+
 ![pic](sht20/pic/02.png)<br>
 ### continuous read
 sht20c<br>
+
 ![pic](sht20/pic/03.png)<br>
 <br>
 
