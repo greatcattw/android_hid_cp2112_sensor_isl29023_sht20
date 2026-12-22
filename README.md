@@ -4,8 +4,7 @@
 compile for yoursalf
 <br>
 ![pic](pic/new1.png)<br>
-<br>
-Select "Enpty Views Activity"
+Select "Enpty Views Activity"<br>
 <br>
 ![pic](pic/new2.png)<br>
 <br>
@@ -18,8 +17,11 @@ built it. <br>
 ## hardware
 ## APK
 ### press button and read once.
+sht20a<br>
 ### press button and read once with log.
+sht20b<br>
 ### continuous read
+sht20c<br>
 <br>
 
 # cp2112 with isl29023 照度計, by AI
