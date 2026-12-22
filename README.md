@@ -12,8 +12,9 @@ press [ctrl] and drag activity_main.xml to layout, android studio will auto modi
 press [ctrl] and drag *.java to kotlin+java\com.example.xxxx, android studio will auto modify. <br>
 built it. <br>
 
-# cp2112 with SHT20/HTU21D 溫濕度計, by AI
+# cp2112 with PCF8591 AD
 ## In progress
+# cp2112 with SHT20/HTU21D 溫濕度計, by AI
 ## hardware
 <img src="sht20/pic/hw.jpg" alt="pic" width="25%">
 ## APK
