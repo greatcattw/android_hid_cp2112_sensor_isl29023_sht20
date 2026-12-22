@@ -13,11 +13,17 @@ press [ctrl] and drag activity_main.xml to layout, android studio will auto modi
 press [ctrl] and drag *.java to com, android studio will auto modify. <br>
 built it. <br>
 
-# cp2112 with SHT20/HTU21D 溫濕度計
+# cp2112 with SHT20/HTU21D 溫濕度計, by AI
 ## In progress
+## hardware
+## APK
+### press button and read once.
+### press button and read once with log.
+### continuous read
+<br>
 
-# cp2112 with isl29023 照度計
-## hw
+# cp2112 with isl29023 照度計, by AI
+## hardware
 Device 7-bit address is 0x44
 <br>
 ![pic](pic/hw.jpg)<br>
