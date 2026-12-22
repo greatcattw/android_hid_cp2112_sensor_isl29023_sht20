@@ -9,19 +9,23 @@ Select "Enpty Views Activity"<br>
 ![pic](pic/new2.png)<br>
 <br>
 press [ctrl] and drag activity_main.xml to layout, android studio will auto modify. <br>
-press [ctrl] and drag *.java to com, android studio will auto modify. <br>
+press [ctrl] and drag *.java to kotlin+java\com.example.xxxx, android studio will auto modify. <br>
 built it. <br>
 
 # cp2112 with SHT20/HTU21D 溫濕度計, by AI
 ## In progress
 ## hardware
+![pic](sht20/pic/hw.jpg)<br>
 ## APK
 ### press button and read once.
 sht20a<br>
+![pic](sht20/pic/01.png)<br>
 ### press button and read once with log.
 sht20b<br>
+![pic](sht20/pic/02.png)<br>
 ### continuous read
 sht20c<br>
+![pic](sht20/pic/03.png)<br>
 <br>
 
 # cp2112 with isl29023 照度計, by AI
