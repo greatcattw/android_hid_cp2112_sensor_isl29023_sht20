@@ -15,7 +15,7 @@ built it. <br>
 # cp2112 with SHT20/HTU21D 溫濕度計, by AI
 ## In progress
 ## hardware
-<img src="sht20/pic/hw.jpg" alt="pic" width="50%">
+<img src="sht20/pic/hw.jpg" alt="pic" width="25%">
 ## APK
 ### press button and read once.
 sht20a<br>
@@ -32,7 +32,7 @@ sht20c<br>
 ## hardware
 Device 7-bit address is 0x44
 <br>
-![pic](pic/hw.jpg)<br>
+<img src="pic/hw.jpg" alt="pic" width="25%">
 <br>
 
 ## apk
