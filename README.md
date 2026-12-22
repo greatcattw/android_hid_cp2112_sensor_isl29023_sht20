@@ -1,4 +1,18 @@
 # In progress
+
+## how to use for android studio 
+compile for yoursalf
+<br>
+![pic](pic/new1.png)<br>
+<br>
+Select "Enpty Views Activity"
+<br>
+![pic](pic/new2.png)<br>
+<br>
+press [ctrl] and drag activity_main.xml to layout, android studio will auto modify. <br>
+press [ctrl] and drag *.java to com, android studio will auto modify. <br>
+built it. <br>
+
 # cp2112 with SHT20/HTU21D 溫濕度計
 ## In progress
 
@@ -27,12 +41,3 @@ auto read
 ![pic](pic/ver3.jpg)<br>
 <br>
 
-## how to use for android studio 
-compile for yoursalf
-<br>
-![pic](pic/new1.png)<br>
-<br>
-Select "Enpty Views Activity"
-<br>
-![pic](pic/new2.png)<br>
-<br>
