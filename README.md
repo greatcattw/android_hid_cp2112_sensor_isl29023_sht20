@@ -14,34 +14,18 @@ built it. <br>
 
 # cp2112 with PCF8591 AD
 ## In progress
+Device 7-bit address is 0x48<>
+[Detail](pcf8591/00.md)<br>
+<img src="pcf8591/pic/hw.jpg" alt="pic" width="25%">
+
+
 # cp2112 with SHT20/HTU21D 溫濕度計, by AI
 [Detail](sht20/00.md)<br>
 <img src="sht20/pic/hw.jpg" alt="pic" width="25%">
 
 
 # cp2112 with isl29023 照度計, by AI
-## hardware
 Device 7-bit address is 0x44
-<br>
+[Detail](isl29023/00.md)<br>
 <img src="pic/hw.jpg" alt="pic" width="25%">
 <br>
-
-## apk
-
-### press button and run
-basic version<br>
-01_basic_ver_A<br>
-![pic](pic/ver1.jpg)<br>
-<br>
-### log
-show logs<br>
-02_ver_C<br>
-![pic](pic/ver2.jpg)<br>
-<br>
-### auto read
-auto read <br>
-03_auto_ver_D
-<br>
-![pic](pic/ver3.jpg)<br>
-<br>
-
