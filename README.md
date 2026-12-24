@@ -18,6 +18,20 @@ Device 7-bit address is 0x48<br>
 [Detail](pcf8591/00.md)<br>
 <img src="pcf8591/pic/hw.jpg" alt="pic" width="25%">
 
+## APK
+### press button and read once.
+pcf8591a<br>
+
+![pic](pic/01.png)<br>
+### press button and read once with log.
+pcf8591b<br>
+
+![pic](pic/02.png)<br>
+### continuous read
+pcf8591c<br>
+
+![pic](pic/03.png)<br>
+<br>
 
 # cp2112 with SHT20/HTU21D 溫濕度計, by AI
 [Detail](sht20/00.md)<br>
