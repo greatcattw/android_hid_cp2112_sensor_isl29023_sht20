@@ -27,5 +27,5 @@ Device 7-bit address is 0x48<br>
 # cp2112 with isl29023 照度計, by AI
 Device 7-bit address is 0x44<br>
 [Detail](isl29023/00.md)<br>
-<img src="pic/hw.jpg" alt="pic" width="25%">
+<img src="isl29023/pic/hw.jpg" alt="pic" width="25%">
 <br>
