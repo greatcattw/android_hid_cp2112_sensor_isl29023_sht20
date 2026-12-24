@@ -15,7 +15,7 @@ built it. <br>
 # cp2112 with PCF8591 AD
 ## In progress
 # cp2112 with SHT20/HTU21D 溫濕度計, by AI
-## hardware
+[Detail](sht20/00.md)<br>
 <img src="sht20/pic/hw.jpg" alt="pic" width="25%">
 
 
