@@ -19,27 +19,23 @@ MAX30102 心率<br>
 BMP085 氣壓<br>
 BMP180 氣壓<br>
 
+# cp2112 with PCF8574 output, by AI
 
+## hardware
+<img src="pcf8574/pic/hw.jpg" alt="pic" width="50%">
+
+
+## APK
+### press button and write once.
+pcf8574<br>
+![pic](pcf8574/pic/01.png)<br>
+
+<!==========>
 
 # cp2112 with PCF8591 ADC, by AI
 Device 7-bit address is 0x48<br>
 [Detail](pcf8591/00.md)<br>
 <img src="pcf8591/pic/hw.jpg" alt="pic" width="25%">
-
-## APK
-### press button and read once.
-pcf8591a<br>
-
-![pic](pcf8591/pic/01.png)<br>
-### press button and read once with log.
-pcf8591b<br>
-
-![pic](pcf8591/pic/02.png)<br>
-### continuous read
-pcf8591c<br>
-
-![pic](pcf8591/pic/03.png)<br>
-<br>
 
 # cp2112 with SHT20/HTU21D 溫濕度計, by AI
 [Detail](sht20/00.md)<br>
