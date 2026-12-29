@@ -21,9 +21,9 @@ BMP180 氣壓<br>
 
 # cp2112 with PCF8574 output, by AI
 Device 7-bit address is 0x20<br>
-[Detail](pcf858574/00.md)<br>
+[Detail](pcf8574/00.md)<br>
 ## hardware
-<img src="pcf8574/pic/hw.jpg" alt="pic" width="50%">
+<img src="pcf8574/pic/hw.jpg" alt="pic" width="25%">
 
 ## APK
 ### press button and write once.
