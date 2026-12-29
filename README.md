@@ -30,7 +30,7 @@ BMP180 氣壓<br>
 pcf8574<br>
 ![pic](pcf8574/pic/01.png)<br>
 
-<!==========>
+<!==========!>
 
 # cp2112 with PCF8591 ADC, by AI
 Device 7-bit address is 0x48<br>
