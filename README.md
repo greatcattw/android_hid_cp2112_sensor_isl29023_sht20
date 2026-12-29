@@ -12,12 +12,16 @@ press [ctrl] and drag activity_main.xml to layout, android studio will auto modi
 press [ctrl] and drag *.java to kotlin+java\com.example.xxxx, android studio will auto modify. <br>
 built it. <br>
 
+<hr>
+
 # cp2112 with sensors, by AI
 ## In progress
 MAX30100 心率/脈搏/血氧 <br>
 MAX30102 心率<br>
 BMP085 氣壓<br>
 BMP180 氣壓<br>
+
+<hr>
 
 # cp2112 with PCF8574 output, by AI
 Device 7-bit address is 0x20<br>
@@ -30,7 +34,7 @@ Device 7-bit address is 0x20<br>
 pcf8574<br>
 ![pic](pcf8574/pic/01.png)<br>
 
-
+<hr>
 
 # cp2112 with PCF8591 ADC, by AI
 Device 7-bit address is 0x48<br>
@@ -38,6 +42,7 @@ Device 7-bit address is 0x48<br>
 <img src="pcf8591/pic/hw.jpg" alt="pic" width="25%">
 
 # cp2112 with SHT20/HTU21D 溫濕度計, by AI
+Device 7-bit address is 0x40<br>
 [Detail](sht20/00.md)<br>
 <img src="sht20/pic/hw.jpg" alt="pic" width="25%">
 
